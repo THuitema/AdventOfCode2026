@@ -5,8 +5,8 @@ This project uses Stack and the Haskell `base` and `containers` packages. Each p
 
 ## Start a puzzle
 
-1. Save your puzzle input as `inputs/2026/day01.txt` (the `inputs/` directory is ignored by Git).
-2. Implement `solve` in `src/Year2026/Day01.hs`. Return `Right (part1, part2)` when both answers are ready.
+1. Save puzzle input as `inputs/2026/dayXX.txt` (the `inputs/` directory is ignored by Git).
+2. Implement `solve` in `src/Year2026/DayXX.hs`. Return `Right (part1, part2)` when both answers are ready.
 3. Run it:
 
    ```sh
