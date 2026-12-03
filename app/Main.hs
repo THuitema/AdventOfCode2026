@@ -5,6 +5,7 @@ import System.Exit (die)
 import Text.Printf (printf)
 import Text.Read (readMaybe)
 import qualified Year2026.Day01 as Day01
+import qualified Year2026.Day02 as Day02
 
 main :: IO ()
 main = do
@@ -35,6 +36,7 @@ type Solution = String -> Either String (String, String)
 
 solution :: Int -> Int -> Maybe Solution
 solution 2026 1 = Just Day01.solve
+solution 2026 2 = Just Day02.solve
 solution _ _ = Nothing
 
 usage :: String
