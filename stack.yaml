@@ -1,3 +1,5 @@
 resolver: ghc-9.10.3
 packages:
   - .
+extra-deps:
+  - split-0.2.5.1@sha256:b54beca1d45db0fcd0709f947c609321194ad6609b93645a112756e3b67e6b02,2874
