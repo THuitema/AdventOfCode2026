@@ -8,6 +8,7 @@ import qualified Year2026.Day01 as Day01
 import qualified Year2026.Day02 as Day02
 import qualified Year2026.Day03 as Day03
 import qualified Year2026.Day04 as Day04
+import qualified Year2026.Day05 as Day05
 
 main :: IO ()
 main = do
@@ -41,6 +42,7 @@ solution 2026 1 = Just Day01.solve
 solution 2026 2 = Just Day02.solve
 solution 2026 3 = Just Day03.solve
 solution 2026 4 = Just Day04.solve
+solution 2026 5 = Just Day05.solve
 solution _ _ = Nothing
 
 usage :: String
